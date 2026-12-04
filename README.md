@@ -16,8 +16,6 @@
 
 **Works perfectly with free Elementor**—no Elementor Pro required.
 
-🚀 [Grab the Pro Version in a Limited Time Deal](https://analogwp.com/custom-library-for-elementor/?utm_source=github&utm_medium=readme)
-
 ## Table of Contents
 
 - [Features](#features)
@@ -33,7 +31,7 @@
 
 ## Features
 
-### Free Features
+### Core Features
 
 ✅ **One-Click Template Saving** – Add any Elementor template to your library instantly
 ✅ **Custom Categories** – Organize templates by type, project, or client
@@ -45,16 +43,18 @@
 ✅ **SVG Upload Support** – Safely upload SVG files with built-in sanitization
 ✅ **Version Rollback** – Revert to previous plugin versions if needed
 
-### Pro Features – Lifetime Deal Available!
+### Team and Agency Features
 
-🚀 **Role-Based Access Controls** – Show/hide the library for specific users or roles
-🚀 **Custom Branding** – Change library colors, button styles, and icon to match your brand
-🚀 **Import/Export Templates** – Bulk migrate templates between sites or share with clients
-🚀 **Custom Trigger Icon** – Replace the default library icon with your own branding
-🚀 **Settings Access Control** – Restrict who can modify plugin settings
-🚀 **White-Label Ready** – Perfect for agencies delivering branded client experiences
+Everything that used to be in Custom Library Pro is now included:
 
-[Get Pro with Lifetime Access →](https://analogwp.com/custom-library-for-elementor/?utm_source=github&utm_medium=readme)
+✅ **Remote Library** – Access your template library from any website
+✅ **Template Reports** – Track template imports and see your most popular templates
+✅ **Role-Based Access Controls** – Show/hide the library for specific users or roles
+✅ **Custom Branding** – Change library colors, button styles, and icon to match your brand
+✅ **Import/Export Templates** – Bulk migrate templates between sites or share with clients
+✅ **Custom Trigger Icon** – Replace the default library icon with your own branding
+✅ **Settings Access Control** – Restrict who can modify plugin settings
+✅ **White-Label Ready** – Perfect for agencies delivering branded client experiences
 
 ## Why Custom Library?
 
@@ -81,8 +81,6 @@ Clients often struggle when adding new pages or sections—they accidentally bre
 - Reduce post-launch support requests and "fix my page" calls
 - Empower clients to expand their site while staying on-brand
 - Show clear value and professionalism in your deliverables
-
-[Upgrade to Pro](https://analogwp.com/custom-library-for-elementor/?utm_source=github&utm_medium=readme) for role-based access controls, custom branding, and import/export features perfect for teams.
 
 ## Installation
 
@@ -128,7 +126,7 @@ A: Elementor's default library shows all templates and blocks, which can be over
 - Perfect for client handovers with pre-approved templates
 
 **Q: Can I use this for client projects?**
-A: Absolutely! Custom Library is perfect for agencies. Create a curated set of on-brand templates your clients can safely reuse without breaking designs. The Pro version includes role-based access controls and custom branding—ideal for white-label client delivery.
+A: Absolutely! Custom Library is perfect for agencies. Create a curated set of on-brand templates your clients can safely reuse without breaking designs. Role-based access controls and custom branding are built in—ideal for white-label client delivery.
 
 **Q: Are any pre-made templates included?**
 A: No. Custom Library is designed for you to add your own templates. This ensures your library only contains templates relevant to your projects and brand.
@@ -136,8 +134,8 @@ A: No. Custom Library is designed for you to add your own templates. This ensure
 **Q: Does it work with other page builders?**
 A: No, Custom Library is specifically built for Elementor and integrates directly into the Elementor editor workflow.
 
-**Q: How do I upgrade to Pro?**
-A: Visit [analogwp.com/custom-library-for-elementor](https://analogwp.com/custom-library-for-elementor/?utm_source=github&utm_medium=readme) to upgrade. We offer a **lifetime deal** with no recurring subscription.
+**Q: I have Custom Library Pro. What happens when I update?**
+A: All of Custom Library Pro's features are now part of Custom Library. When you update to 2.6.0, Custom Library Pro is deactivated automatically and your settings, remote connections and import reports are kept. You can then delete the Custom Library Pro plugin.
 
 **Q: Where can I find documentation?**
 A: Full documentation is available at [analogwp.com/cl-docs](https://analogwp.com/cl-docs).
