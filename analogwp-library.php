@@ -193,7 +193,7 @@ if ( ! function_exists( 'agwp_custom_library_for_elementor_fs' ) ) {
 					'type'           => 'plugin',
 					'public_key'     => 'pk_933cd86a01a4af4c84ed15dae1d5f',
 					'is_premium'     => false,
-					'has_addons'     => true,
+					'has_addons'     => false,
 					'has_paid_plans' => false,
 					'menu'           => array(
 						'slug'           => 'agwp-custom-library',
@@ -213,6 +213,17 @@ if ( ! function_exists( 'agwp_custom_library_for_elementor_fs' ) ) {
 
 	// Init Freemius.
 	agwp_custom_library_for_elementor_fs();
+	// There are no paid plans; never show Freemius's trial promotion (sites may still have an old trial flag stored).
+	agwp_custom_library_for_elementor_fs()->add_filter( 'show_trial', '__return_false' );
+	// And drop one Freemius already saved, which would otherwise stay until dismissed.
+	add_action(
+		'admin_init',
+		static function () {
+			if ( agwp_custom_library_for_elementor_fs()->is_in_trial_promotion() ) {
+				agwp_custom_library_for_elementor_fs()->remove_sticky( 'trial_promotion' );
+			}
+		}
+	);
 	// Signal that SDK was initiated.
 	do_action( 'agwp_custom_library_for_elementor_fs_loaded' );
 
