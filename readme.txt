@@ -1,6 +1,6 @@
 === Custom Library for Elementor – Custom Library for Elementor Templates, Elementor Patterns & Elementor Library ===
 Contributors: analogwp, lushkant, johnpixle
-Requires at least: 6.0
+Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 6.9
 Stable tag: 2.6.0
@@ -156,6 +156,7 @@ Contact us via the [support page](https://analogwp.com/contact/) or use the supp
 * New: Custom Library Pro is deactivated automatically when this version is active; your settings are kept and you can delete it
 * Removed: Licensing, upgrade prompts and the discount-code form
 * Removed: Freemius free-trial promotion notice
+* Changed: Requires WordPress 6.6 or newer; the library popup, Reports and Connections need its React runtime
 
 = 2.5.0 =
 * New: "Save in Custom Library" dropdown menu at Page Save Options menu inside Elementor editor

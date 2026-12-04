@@ -100,7 +100,7 @@ Clients often struggle when adding new pages or sections—they accidentally bre
 
 ### Requirements
 
-- **WordPress:** 6.0 or higher
+- **WordPress:** 6.6 or higher
 - **PHP:** 7.4 or higher
 - **Elementor:** Free or Pro version
 

@@ -16,7 +16,7 @@
  * License:     GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: analogwp-library
- * Requires at least: 6.0
+ * Requires at least: 6.6
  * Requires PHP: 7.4
  * Elementor tested up to: 3.35.9
  * Elementor Pro tested up to: 3.35.1
@@ -26,7 +26,7 @@ defined( 'ABSPATH' ) || exit;
 
 define( 'AGWP_LIBRARY_ELEMENTOR_MINIMUM', '3.20.0' );
 define( 'AGWP_LIBRARY_PHP_MINIMUM', '7.4' );
-define( 'AGWP_LIBRARY_WP_MINIMUM', '6.0' );
+define( 'AGWP_LIBRARY_WP_MINIMUM', '6.6' );
 define( 'AGWP_LIBRARY_VERSION', '2.6.0' );
 define( 'AGWP_LIBRARY_PLUGIN_FILE', __FILE__ );
 define( 'AGWP_LIBRARY_PLUGIN_URL', plugin_dir_url( AGWP_LIBRARY_PLUGIN_FILE ) );
