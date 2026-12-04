@@ -2,7 +2,7 @@
 Contributors: analogwp, lushkant, johnpixle
 Requires at least: 6.6
 Requires PHP: 7.4
-Tested up to: 6.9
+Tested up to: 7.1
 Stable tag: 2.6.0
 Tags: elementor, elementor templates, elementor library, elementor widgets, elementor addons
 License: GPLv2
