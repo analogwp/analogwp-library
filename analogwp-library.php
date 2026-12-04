@@ -32,7 +32,6 @@ define( 'AGWP_LIBRARY_PLUGIN_FILE', __FILE__ );
 define( 'AGWP_LIBRARY_PLUGIN_URL', plugin_dir_url( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_DIR', plugin_dir_path( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_BASE', plugin_basename( AGWP_LIBRARY_PLUGIN_FILE ) );
-define( 'AGWP_LIBRARY_PLUGIN_PRO_URL', 'https://analogwp.com/custom-library-for-elementor' );
 
 // Custom Library Pro is now part of this plugin: stop and retire the old add-on.
 require_once AGWP_LIBRARY_PLUGIN_DIR . 'inc/pro/class-legacy-pro.php';

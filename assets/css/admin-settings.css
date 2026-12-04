@@ -93,7 +93,6 @@ body.custom-library_page_analog-custom-library-settings .wrap {
 	align-items: center;
 }
 
-
 .ang-custom-library .forminp-button .description {
 	margin-top: 0;
 }
@@ -209,9 +208,7 @@ body.custom-library_page_analog-custom-library-settings .wrap {
 /**
  * Sidebar
  */
-.ang-custom-library .sidebar .plugin-banner,
-.ang-custom-library .sidebar .promo,
-.ang-custom-library .sidebar .upgrade-box {
+.ang-custom-library .sidebar .plugin-banner {
 	background: #fff;
 	border-radius: 8px;
 	padding: 30px 30px 25px;
@@ -249,67 +246,6 @@ body.custom-library_page_analog-custom-library-settings .wrap {
 .ang-custom-library .sidebar .social {
 	display: flex;
 	gap: 15px;
-}
-
-
-.ang-custom-library .sidebar .upgrade-box {
-	margin-top: 0;
-	background: #fff;
-	border: 1px solid #dcdcdc;
-	margin-bottom: 30px;
-
-	.ang-discount-response {
-		font-style: italic;
-		font-weight: 500;
-		color: #602BC2;
-	}
-
-	&.special {
-		border-color:#602BC2;
-		background: #E1D5F6;
-		
-		h3 {
-			margin: 0;
-			font-size: 18px;
-			color:#602BC2;
-			line-height: 1.5;
-		}
-
-		h3 + p {
-			font-size: 15px;
-		}
-
-		 input[type="email"]:focus,
-		 input[type="text"]:focus {
-			border-color:#602BC2;
-			box-shadow: 0 0 0 1px #602BC2;
-		 }
-
-		.button,
-		.button-secondary {
-			background-color:#602BC2;
-			border-color:#602BC2;
-			color:#fff;
-
-			&:hover,
-			&:focus {
-				box-shadow: none;
-			}
-		}
-
-		a {
-			color:currentColor;
-		}
-	}
-
-	.regular-text {
-		width: 100%;
-		margin-bottom: 10px;
-	}
-}
-
-.ang-custom-library .upgrade-box + .promo {
-	margin-top: 30px;
 }
 
 .ang-custom-library .sidebar .form-newsletter input {
@@ -410,9 +346,7 @@ body.custom-library_page_analog-custom-library-settings .wrap {
 
 .ang-custom-library.import-export .tab-content + .submit,
 .ang-custom-library.tools .tab-content + .submit,
-.ang-custom-library.version-control .tab-content + .submit,
-.ang-custom-library.remote-promo .tab-content + .submit,
-.ang-custom-library.reports-promo .tab-content + .submit {
+.ang-custom-library.version-control .tab-content + .submit {
 	display: none;
 }
 
@@ -443,92 +377,6 @@ body.custom-library_page_analog-custom-library-settings .wrap {
   color: #46b450;
 }
 
-.ang-custom-library .pro-tag {
-	display: inline-block;
-	background: #4D45BD;
-	text-transform: uppercase;
-	font-size: 12px;
-	border-radius: 5px;
-	padding: 4px 6px;
-	color: #fff;
-	border: 2px solid transparent;
-}
-
-/**
- * Promo.
- */
-.ang-custom-library *[class*="forminp-promo-"] .pro-tag:hover,
-.ang-custom-library *[class*="forminp-promo-"] .pro-tag:focus,
-.ang-custom-library *[class*="forminp-promo-"] .pro-tag:active {
-	background: transparent;
-	border-color: #4D45BD;
-	color: #4D45BD !important;
-	box-shadow: none;
-	outline: none;
-}
-
-.ang-custom-library .promo-btn {
-	pointer-events: none;
-	cursor: default;
-}
-
-.ang-custom-library td[class*=" forminp-promo-"] {
-	opacity: 0.7;
-}
-
-.ang-custom-library td[class*=" forminp-promo-"] input:disabled {
-	box-shadow: none;
-	border-radius: 4px;
-	border: 1px solid #8c8f94;
-	padding: 8px 8px;
-}
-
-.ang-custom-library td[class*=" forminp-promo-"] input[type="submit"]:disabled {
-	padding: 5px 16px;
-}
-
-.ang-custom-library td[class*=" forminp-promo-"] input + a {
-	margin-left: 8px;
-}
-
-.ang-custom-library .forminp-promo-title a {
-	text-decoration: none;
-	display: flex;
-	gap: 10px;
-	color: currentColor;
-	align-items: center;
-	outline: none;
-	box-shadow: none;
-}
-
-.ang-custom-library .forminp-promo-media-image {
-	display: flex;
-	gap: 20px;
-}
-
-.ang-custom-library .forminp-promo-radio ul,
-.ang-custom-library .forminp-promo-multi-checkbox fieldset > ul {
-	margin: 0;
-	display: grid;
-	grid-template-columns: repeat(auto-fill, 320px);
-}
-
-.ang-custom-library .forminp-promo-multi-checkbox fieldset > ul label,
-.ang-custom-library .forminp-promo-color {
-	display: flex;
-	align-items: center;
-	gap: 6px;
-}
-
-.ang-custom-library .forminp-promo-media-image .promo-btn {
-	margin-right: 8px;
-}
-
-.ang-custom-library .forminp-promo-export-templates .description {
-	margin-top: 0;
-	margin-bottom: 10px;
-}
-
 /**
  * Rollback styles.
  */
@@ -549,30 +397,13 @@ body.custom-library_page_analog-custom-library-settings .wrap {
 /**
  * Remote Library Settings
  */
-.ang-custom-library .nav-tab-wrapper .nav-tab-remote-promo::after,
-.ang-custom-library .nav-tab-wrapper .nav-tab-reports-promo::after {
-	content: "PRO";
-	float: left;
-	margin-right: 8px;
-	background: #4D45BD;
-	text-transform: uppercase;
-	font-size: 10px;
-	border-radius: 5px;
-	padding: 2px 3px;
-	color: #fff;
-	border: 2px solid transparent;
-}
-
-#analog_custom_library_remote_settings-description + .form-table,
-#analog_custom_library_promo_remote_settings-description + .form-table,
-#analog_custom_library_promo_reports_settings-description + .form-table {
+#analog_custom_library_remote_settings-description + .form-table {
 	tbody tr > * {
 		display: block;
 		width: 100%;
 	}
 
-	.forminp-radio ul,
-	.forminp-promo-radio ul {
+	.forminp-radio ul {
 		display: flex;
 		flex-direction: column;
 		gap: 0;

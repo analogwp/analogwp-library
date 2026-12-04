@@ -9,14 +9,6 @@
 	display: none;
 }
 
-.ang-custom-library .sidebar .plugin-banner .brand .pro-tag {
-	margin-top: 6px;
-}
-
-.ang-custom-library .sidebar .plugin-banner .brand .version {
-	display: none;
-}
-
 .ang-custom-library .forminp-import-templates input[type="file"] {
 	box-shadow: none;
 	border-radius: 4px;

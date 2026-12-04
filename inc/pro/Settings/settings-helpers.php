@@ -356,18 +356,6 @@ function update_settings_globals( $data ) {
 add_filter( 'analog_custom_library_settings_data', __NAMESPACE__ . '\update_settings_globals' );
 
 /**
- * Update settings sidebar plugin info.
- *
- * @return void
- */
-function update_settings_sidebar_plugin_info() {
-	?>
-	<span class="pro-tag">Pro</span>
-	<?php
-}
-add_action( 'analog_custom_library_sidebar_plugin_info_section', __NAMESPACE__ . '\update_settings_sidebar_plugin_info' );
-
-/**
  * Update plugin public name.
  *
  * @param string $name Plugin public name.

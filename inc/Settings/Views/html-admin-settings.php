@@ -17,7 +17,6 @@ $tab_exists        = isset( $tabs[ $current_tab ] ) || has_action( 'analog_custo
 $current_tab_label = $tabs[ $current_tab ] ?? '';
 $plugin_title      = Plugin::get_plugin_public_name();
 
-global $current_user;
 
 if ( ! $onboarding_active && ! $tab_exists ) {
 	wp_safe_redirect( admin_url( 'admin.php?page=agwp-custom-library' ) );
@@ -79,37 +78,8 @@ if ( ! $onboarding_active && ! $tab_exists ) {
 				</div>
 				<ul class="feature-list">
 					<li><a href="https://analogwp.com/cl-docs/?utm_source=plugin&utm_medium=referral&utm_campaign=settings-sidebar" target="_blank">Documentation</a></li>
-					<?php if ( ! Plugin::instance()->has_pro_active() ) : ?>
-					<li><a href="https://analogwp.com/custom-library-for-elementor/?utm_source=plugin&utm_medium=referral&utm_campaign=settings-sidebar" target="_blank">Explore Custom Library Features</a></li>
-					<li><a href="https://analogwp.com/all-access-pass/?utm_source=plugin&utm_medium=referral&utm_campaign=settings-sidebar" target="_blank">Unlimited Access Pass</a></li>
-					<?php endif; ?>
 				</ul>
 			</div>
-
-			<?php if ( ! Plugin::instance()->has_pro_active() ) : ?>
-				<div class="upgrade-box special">
-					<h3>🔥 Upgrade to Custom Library PRO with a Special Discount</h3>
-
-					<p>Get additional features like <strong>Remote Library, Template Reports, Custom Branding/White-Label, Import/Export Templates, Role-Based Access Controls, Priority support and <a href="https://analogwp.com/custom-library-for-elementor/?utm_source=plugin&utm_medium=referral&utm_campaign=promo-settings-sidebar" target="_blank">so much more</a></strong> while helping us support its development and maintenance.</p>
-
-					<form id="js-ang-custom-library-request-discount" method="post">
-						<input required type="email" class="regular-text" name="email" value="<?php echo esc_attr( $current_user->user_email ); ?>" placeholder="<?php esc_attr_e( 'Your Email', 'analogwp-library' ); ?>">
-						<input required type="text" class="regular-text" name="first_name" value="<?php echo esc_attr( $current_user->first_name ); ?>" placeholder="<?php esc_attr_e( 'First Name', 'analogwp-library' ); ?>">
-						<input type="submit" class="button" style="width:100%" value="<?php esc_attr_e( 'Send me the coupon', 'analogwp-library' ); ?>" data-default-label="<?php esc_attr_e( 'Send me the coupon', 'analogwp-library' ); ?>">
-						<p class="ang-discount-response"><span></span></p>
-					</form>
-
-					<p>
-						<?php
-						printf(
-								/* translators: %s: Link to AnalogWP privacy policy. */
-							esc_html__( 'By submitting your details, you agree to our %s.', 'analogwp-library' ),
-							'<a target="_blank" href="https://analogwp.com/privacy-policy/">' . esc_html__( 'privacy policy', 'analogwp-library' ) . '</a>'
-						);
-						?>
-					</p>
-				</div>
-			<?php endif; ?>
 
 			<div class="help-box">
 					<div>
@@ -117,9 +87,6 @@ if ( ! $onboarding_active && ! $tab_exists ) {
 					</div>
 
 					<div>
-						<?php if ( Plugin::instance()->has_pro_active() ) : ?>
-						<a class="button button-secondary" href="<?php echo esc_url( admin_url( 'admin.php?page=agwp-custom-library-account' ) ); ?>">Account</a>
-					<?php endif; ?>
 					<a class="button button-secondary" href="<?php echo esc_url( admin_url( 'admin.php?page=agwp-custom-library-contact' ) ); ?>">Create a Support Request</a>
 					</div>
 				</div>

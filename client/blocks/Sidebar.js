@@ -335,10 +335,6 @@ const Sidebar = ( { state } ) => {
 			}
 		}
 
-		if ( AGWP_LIBRARY.license.status !== 'valid' && context.state.showFree ) {
-			foundItems = foundItems.filter( block => !block.is_pro );
-		}
-
 		if ( blocksSearchInput ) {
 			foundItems = context.state.itemFilteredWithSearchTerm( foundItems, blocksSearchInput );
 		}
@@ -456,7 +452,7 @@ const Sidebar = ( { state } ) => {
 			const type = elementor.config.document.type;
             const cats = categoriesData();
 
-			if ( context.state.showFree && AGWP_LIBRARY.license.status !== 'valid' ) {
+			if ( context.state.showFree ) {
 				return initialTab;
 			}
 

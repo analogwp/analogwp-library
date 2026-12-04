@@ -5,7 +5,7 @@ import ThemeContext, { Theme } from './contexts/ThemeContext';
 import Header from './Header';
 import Notifications from './Notifications';
 import { applyPresetClass, getDefaultPreset } from './PresetToggle';
-import { getTime, getPageComponents, hasProTemplates } from './utils';
+import { getTime, getPageComponents } from './utils';
 const { apiFetch } = wp;
 import 'regenerator-runtime/runtime';
 
@@ -160,7 +160,6 @@ class App extends React.Component {
 			group: true,
 			tab: 'blocks',
 			blocksTab: 'all',
-			hasPro: false,
 			settings: {},
 			blocksSearchInput: '',
 			sourceFilter: 'all', // Source filter: 'all', 'local', 'remote'
@@ -249,7 +248,6 @@ class App extends React.Component {
 			archive: library.templates,
 			blockArchive: library.blocks,
 			count: library.templates.length,
-			hasPro: hasProTemplates( library.templates ),
 			blocks: library.blocks,
 			blocksTab: 'all',
 			syncing: false,

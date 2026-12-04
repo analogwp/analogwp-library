@@ -110,9 +110,6 @@ const Container = styled.div`
 				transform: translateY(20px);
 				opacity: 0;
 			}
-			.analog-custom-library-promo {
-				text-decoration: none;
-			}
 		}
 	}
 
@@ -230,8 +227,7 @@ const Container = styled.div`
 const BlockList = ( { state, importBlock, favorites, makeFavorite } ) => {
 	const context = React.useContext( AnalogContext );
 
-	// Filter by license status.
-	let filteredBlocks = context.state.blocks.filter( block => ! ( AGWP_LIBRARY.license.status !== 'valid' && context.state.showFree && Boolean( block.is_pro ) ) );
+	let filteredBlocks = context.state.blocks;
 
 	// Apply source filter if enabled.
 	const sourceFilter = context.state.sourceFilter;
@@ -248,8 +244,6 @@ const BlockList = ( { state, importBlock, favorites, makeFavorite } ) => {
 	}
 
 	const fallbackImg = AGWP_LIBRARY.pluginURL + 'assets/img/placeholder.svg';
-
-	const isValid = ( isPro ) => ! ( isPro && AGWP_LIBRARY.license.status !== 'valid' );
 
 	// Masonry breakpoints.
 	let breakpointColumnsObj = {
@@ -382,9 +376,6 @@ const BlockList = ( { state, importBlock, favorites, makeFavorite } ) => {
 							<div key={block.id} className={classnames({ 'is-remote-template': block.is_remote })}>
 								<Card>
 									<CardBody>
-										{block.is_pro && (
-											<span className="pro">{__('Pro', 'analogwp-library')}</span>
-										)}
 										{block.is_remote && (
 											<span className="remote-badge" title={block.server_name}><Globe /></span>
 										)}
@@ -412,7 +403,7 @@ const BlockList = ( { state, importBlock, favorites, makeFavorite } ) => {
 												</a></>}
 												<NotificationConsumer>
 													{({add}) => (
-														!requiresElementorPro && isValid(block.is_pro) && (
+														!requiresElementorPro && (
 															<Button isPrimary onClick={() => importBlock(block, add)} className="is-large">
 																<Download/>&nbsp;{__('Insert', 'analogwp-library')}
 															</Button>
@@ -433,7 +424,6 @@ const BlockList = ( { state, importBlock, favorites, makeFavorite } ) => {
 								</Card>
 								<div className="content">
 									<h3>{decodeEntities(block.title)}</h3>
-									{block.is_pro && <span className="pro">{__('Pro', 'analogwp-library')}</span>}
 								</div>
 							</div>
 						);

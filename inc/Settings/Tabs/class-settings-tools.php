@@ -7,7 +7,6 @@
 
 namespace AnalogWP\CustomLibrary\Settings\Tabs;
 
-use AnalogWP\CustomLibrary\Plugin;
 use AnalogWP\CustomLibrary\Settings\Admin_Settings;
 use AnalogWP\CustomLibrary\Settings\Settings_Page;
 use AnalogWP\CustomLibrary\Core\Data\Library_Data;
@@ -115,45 +114,8 @@ class Tools extends Settings_Page {
 			)
 		);
 
-		if ( ! Plugin::instance()->has_pro_active() ) {
-			$settings = array_merge(
-				$settings,
-				array(
-					array(
-						'type'  => 'promo-title',
-						'title' => esc_html__( 'Templates Importer', 'analogwp-library' ),
-						'id'    => 'analog_custom_library_pro_import_templates_title',
-					),
-					array(
-						'type' => 'promo-import-templates',
-						'desc' => esc_html__( 'Imports .json or .zip files exported only via the Custom Library Pro templates exporter.', 'analogwp-library' ),
-						'id'   => 'analog_custom_library_pro_import_templates',
-					),
-					array(
-						'type' => 'sectionend',
-						'id'   => 'analog_custom_library_pro_import_templates_title',
-					),
-					array(
-						'type'  => 'promo-title',
-						'title' => esc_html__( 'Templates Exporter', 'analogwp-library' ),
-						'id'    => 'analog_custom_library_pro_export_templates_title',
-					),
-					array(
-						'type' => 'promo-export-templates',
-						'desc' => esc_html__( 'Exports all the templates published and available in the Custom Library.', 'analogwp-library' ),
-						'id'   => 'analog_custom_library_pro_export_templates',
-					),
-					array(
-						'type' => 'sectionend',
-						'id'   => 'analog_custom_library_pro_export_templates_title',
-					),
-				)
-			);
-		}
-
 		return apply_filters( 'analog_custom_library_get_settings_' . $this->id, $settings );
 	}
-
 
 	/**
 	 * Get outdated templates count.

@@ -133,25 +133,6 @@ class Utils extends Base {
 	}
 
 	/**
-	 * Returns true if the Pro plugin is active.
-	 *
-	 * @return bool
-	 */
-	public static function has_pro() {
-		return defined( 'ANG_PRO_PLUGIN_BASE' );
-	}
-
-	/**
-	 * Returns true if Pro license is active.
-	 *
-	 * @return bool
-	 */
-	public static function is_pro() {
-		$status = Options::get_instance()->get( 'analog_custom_library_license_key_status' );
-		return self::has_pro() && 'valid' === $status;
-	}
-
-	/**
 	 * Enqueues settings toggle via inline css.
 	 *
 	 * @return void
