@@ -33,6 +33,23 @@ define( 'AGWP_LIBRARY_PLUGIN_URL', plugin_dir_url( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_DIR', plugin_dir_path( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_BASE', plugin_basename( AGWP_LIBRARY_PLUGIN_FILE ) );
 
+/**
+ * Whether this site meets the plugin's PHP, WordPress and Elementor requirements,
+ * i.e. whether the plugin (including the former Pro features) will load.
+ *
+ * Reliable from `plugins_loaded` on: Elementor fires `elementor/loaded` while its
+ * main file is included.
+ *
+ * @return bool
+ */
+function agwp_custom_library_requirements_met() {
+	return version_compare( PHP_VERSION, AGWP_LIBRARY_PHP_MINIMUM, '>=' )
+		&& version_compare( get_bloginfo( 'version' ), AGWP_LIBRARY_WP_MINIMUM, '>=' )
+		&& did_action( 'elementor/loaded' )
+		&& defined( 'ELEMENTOR_VERSION' )
+		&& version_compare( ELEMENTOR_VERSION, AGWP_LIBRARY_ELEMENTOR_MINIMUM, '>=' );
+}
+
 // Custom Library Pro is now part of this plugin: stop and retire the old add-on.
 require_once AGWP_LIBRARY_PLUGIN_DIR . 'inc/pro/class-legacy-pro.php';
 \AnalogWP\CustomLibrary\Pro\Legacy_Pro::register();

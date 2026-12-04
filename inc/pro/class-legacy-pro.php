@@ -23,6 +23,13 @@ final class Legacy_Pro {
 	const NOTICE_OPTION = 'analog_custom_library_pro_merged_notice';
 
 	/**
+	 * Whether Pro was stopped in this request because the built-in features replace it.
+	 *
+	 * @var bool
+	 */
+	private static $retiring = false;
+
+	/**
 	 * Register hooks.
 	 *
 	 * @return void
@@ -49,12 +56,17 @@ final class Legacy_Pro {
 	 * Keep Pro from booting. Every Pro release loads itself through
 	 * `agwp_cl_pro_load_plugin` on `plugins_loaded` (priority 20).
 	 *
+	 * Only when this plugin can run here: if its WordPress, PHP or Elementor
+	 * requirements aren't met, Pro keeps working as before.
+	 *
 	 * @return void
 	 */
 	public static function stop() {
-		if ( ! self::pro_loaded() ) {
+		if ( ! self::pro_loaded() || ! agwp_custom_library_requirements_met() ) {
 			return;
 		}
+
+		self::$retiring = true;
 
 		remove_action( 'plugins_loaded', 'agwp_cl_pro_load_plugin', 20 );
 		remove_action( 'admin_notices', 'agwp_cl_pro_fail_load' );
@@ -68,7 +80,7 @@ final class Legacy_Pro {
 	 * @return void
 	 */
 	public static function deactivate() {
-		if ( ! self::pro_loaded() ) {
+		if ( ! self::pro_loaded() || ! self::$retiring || ! class_exists( Features::class, false ) || ! Features::is_loaded() ) {
 			return;
 		}
 
