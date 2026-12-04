@@ -17,6 +17,7 @@ const buildFiles = [
 	'!build/**',
 	'!node_modules/**',
 	'!client/**',
+	'!client-pro/**',
 	'!*.map',
 	'!*.xml',
 	'!gulpfile.js',

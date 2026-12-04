@@ -11,7 +11,7 @@ use AnalogWP\CustomLibrary\Settings\Settings_Page;
 
 defined( 'ABSPATH' ) || exit;
 
-if ( class_exists( '\AnalogWP\CustomLibraryPro\Plugin' ) ) {
+if ( \AnalogWP\CustomLibrary\Plugin::instance()->has_pro_active() ) {
 	return;
 }
 

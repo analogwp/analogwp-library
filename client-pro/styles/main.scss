@@ -1,0 +1,765 @@
+/**
+ * Main Styles for Custom Library Pro Admin App
+ *
+ * @package AnalogWP\CustomLibrary\Pro
+ */
+
+// Variables
+$primary-color: #5c6bc0;
+$secondary-color: #7e57c2;
+$success-color: #26a69a;
+$error-color: #ef5350;
+$border-color: #e0e0e0;
+$bg-color: #f5f5f5;
+$white: #ffffff;
+$text-color: #333333;
+$text-muted: #757575;
+
+// Base styles
+.agwp-pro-admin {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	background: $bg-color;
+	min-height: 100vh;
+}
+
+body[class*="custom-library_page_analog-"] {
+	#wpcontent {
+		padding: 0;
+	}
+
+	.wrap {
+		padding: 0;
+		margin: 0;
+	}
+}
+
+// Header with navigation
+.agwp-pro-header {
+	background: transparent;
+	border-bottom: 1px solid $border-color;
+	padding: 0 24px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	&__container {
+		width: 100%;
+		max-width: 1400px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		height: 56px;
+	}
+
+	&__logo {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	&__title {
+		font-size: 16px;
+		font-weight: 600;
+		color: $text-color;
+	}
+
+	&__nav {
+		display: flex;
+		align-items: center;
+		gap: 4px;
+		height: 100%;
+	}
+
+	&__link {
+		display: flex;
+		align-items: center;
+		padding: 0 16px;
+		height: 100%;
+		color: $text-muted;
+		text-decoration: none;
+		font-size: 14px;
+		font-weight: 500;
+		transition: all 0.2s ease;
+		border-bottom: 2px solid transparent;
+		margin-bottom: -1px;
+
+		&:hover {
+			color: $primary-color;
+			background: rgba($primary-color, 0.03);
+		}
+
+		&.is-active {
+			color: $primary-color;
+			border-bottom-color: $primary-color;
+		}
+
+		&:hover,
+		&:focus,
+		&:active {
+			outline: none;
+			box-shadow: none;
+		}
+	}
+}
+
+// Header nav layout
+.agwp-pro-admin--header-nav {
+	.agwp-pro-admin__content {
+		min-height: calc(100vh - 56px);
+		max-width: 1400px;
+	}
+}
+
+// Content
+.agwp-pro-admin__content {
+	flex: 1;
+	padding: 24px;
+	overflow-y: auto;
+}
+
+// Page styles
+.agwp-pro-page {
+	max-width: 1400px;
+
+	&__header {
+		margin-bottom: 24px;
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		flex-wrap: wrap;
+		gap: 16px;
+	}
+
+	&__header-content {
+		flex: 1;
+		min-width: 200px;
+	}
+
+	&__header-actions {
+		display: flex;
+		gap: 12px;
+		align-items: center;
+	}
+
+	h1 {
+		font-size: 24px;
+		font-weight: 600;
+		color: $text-color;
+		margin: 0 0 8px 0;
+	}
+
+	&__description {
+		color: $text-muted;
+		margin: 0;
+	}
+}
+
+// Loading
+.agwp-pro-loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	padding: 48px;
+	color: $text-muted;
+}
+
+// Stats Cards
+.agwp-pro-stats-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.agwp-pro-stats-card {
+	background: $white;
+	border-radius: 8px;
+	padding: 20px;
+	display: flex;
+	align-items: baseline;
+	gap: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	border-left: 4px solid var(--card-color, $primary-color);
+
+	&__icon {
+		font-size: 28px;
+	}
+
+	&__content {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&__value {
+		font-size: 28px;
+		font-weight: 700;
+		color: $text-color;
+		line-height: 1.2;
+	}
+
+	&__label {
+		font-size: 13px;
+		color: $text-muted;
+		margin-top: 4px;
+	}
+}
+
+// Reports Grid
+.agwp-pro-reports__grid {
+	display: grid;
+	grid-template-columns: 1fr 320px;
+	gap: 24px;
+
+	@media (max-width: 1200px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.agwp-pro-reports__main {
+	min-width: 0;
+}
+
+.agwp-pro-reports__sidebar {
+	@media (max-width: 1200px) {
+		order: -1;
+	}
+}
+
+// Imports Table
+.agwp-pro-imports-table {
+	background: $white;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+
+	&__header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 16px 20px;
+		border-bottom: 1px solid $border-color;
+		gap: 16px;
+		flex-wrap: wrap;
+
+		h3 {
+			margin: 0;
+			font-size: 16px;
+			font-weight: 600;
+		}
+	}
+
+	&__header-left {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	&__header-right {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+
+		.components-select-control {
+			margin-bottom: 0;
+		}
+
+		.components-base-control__label {
+			margin-bottom: 0;
+			margin-right: 8px;
+			font-size: 13px;
+			color: $text-muted;
+		}
+
+		.components-base-control__field {
+			display: flex;
+			align-items: center;
+			margin-bottom: 0;
+		}
+	}
+
+	&__count {
+		color: $text-muted;
+		font-size: 13px;
+	}
+
+	&__empty {
+		padding: 48px;
+		text-align: center;
+		color: $text-muted;
+	}
+}
+
+// Table
+.agwp-pro-table {
+	width: 100%;
+	border-collapse: collapse;
+
+	th,
+	td {
+		padding: 12px 16px;
+		text-align: left;
+		border-bottom: 1px solid $border-color;
+	}
+
+	th {
+		background: rgba(0, 0, 0, 0.02);
+		font-weight: 600;
+		font-size: 12px;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+		color: $text-muted;
+	}
+
+	td {
+		font-size: 14px;
+	}
+
+	tbody tr:hover {
+		background: rgba($primary-color, 0.02);
+	}
+
+	&__template {
+		strong {
+			display: block;
+			color: $text-color;
+		}
+	}
+
+	&__template-id {
+		font-size: 12px;
+		color: $text-muted;
+	}
+
+	&__client {
+		strong {
+			display: block;
+			color: $text-color;
+			margin-bottom: 2px;
+		}
+	}
+
+	&__client-url {
+		display: block;
+		font-size: 12px;
+		color: $text-muted;
+		text-decoration: none;
+		word-break: break-all;
+
+		&:hover {
+			color: $primary-color;
+			text-decoration: underline;
+		}
+	}
+
+	&__date {
+		white-space: nowrap;
+		color: $text-muted;
+		font-size: 13px;
+	}
+}
+
+// Badges
+.agwp-pro-badge {
+	display: inline-block;
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+
+	&.is-success {
+		background: rgba($success-color, 0.1);
+		color: #1e7e34;
+	}
+
+	&.is-failed {
+		background: rgba($error-color, 0.1);
+		color: #bd2130;
+	}
+
+	&.is-local {
+		background: rgba($success-color, 0.1);
+		color: #1e7e34;
+	}
+
+	&.is-remote {
+		background: rgba($secondary-color, 0.1);
+		color: $secondary-color;
+	}
+}
+
+// Pagination
+.agwp-pro-pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 16px;
+	padding: 16px;
+	border-top: 1px solid $border-color;
+
+	&__info {
+		color: $text-muted;
+		font-size: 13px;
+	}
+}
+
+// Top Templates
+.agwp-pro-top-templates {
+	background: $white;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	padding: 20px;
+
+	h3 {
+		margin: 0 0 16px 0;
+		font-size: 16px;
+		font-weight: 600;
+	}
+
+	&__empty {
+		color: $text-muted;
+		text-align: center;
+		padding: 24px;
+	}
+
+	&__list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		padding: 12px 0;
+		border-bottom: 1px solid $border-color;
+
+		&:last-child {
+			border-bottom: none;
+		}
+	}
+
+	&__rank {
+		width: 24px;
+		height: 24px;
+		background: rgba($primary-color, 0.1);
+		color: $primary-color;
+		border-radius: 50%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 12px;
+		font-weight: 600;
+		flex-shrink: 0;
+	}
+
+	&__info {
+		flex: 1;
+		min-width: 0;
+	}
+
+	&__title {
+		display: block;
+		font-weight: 500;
+		color: $text-color;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	&__id {
+		font-size: 12px;
+		color: $text-muted;
+	}
+
+	&__count {
+		background: $bg-color;
+		padding: 4px 10px;
+		border-radius: 12px;
+		font-size: 13px;
+		font-weight: 600;
+		color: $text-color;
+		flex-shrink: 0;
+	}
+}
+
+// Dashboard
+.agwp-pro-dashboard {
+	&__cards {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 16px;
+	}
+
+	&__card {
+		background: $white;
+		border-radius: 8px;
+		padding: 24px;
+		text-decoration: none;
+		color: $text-color;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+		transition: all 0.2s ease;
+
+		&:hover {
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+			transform: translateY(-2px);
+		}
+
+		h3 {
+			margin: 16px 0 8px 0;
+			font-size: 18px;
+		}
+
+		p {
+			margin: 0;
+			color: $text-muted;
+			font-size: 14px;
+		}
+	}
+
+	&__card-icon {
+		width: 48px;
+		height: 48px;
+		background: rgba($primary-color, 0.1);
+		border-radius: 12px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: $primary-color;
+	}
+}
+
+// Connections page
+.agwp-connections {
+	&__loading {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: 48px;
+		color: $text-muted;
+
+		.components-spinner {
+			margin-bottom: 12px;
+		}
+	}
+
+	&__header {
+		margin-bottom: 24px;
+
+		h1 {
+			margin: 0 0 8px 0;
+			font-size: 24px;
+			font-weight: 600;
+		}
+	}
+
+	&__header-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 16px;
+		margin-bottom: 8px;
+
+		h1 {
+			margin: 0;
+		}
+	}
+
+	&__add-button {
+		flex-shrink: 0;
+	}
+
+	&__description {
+		color: $text-muted;
+		margin: 0;
+	}
+
+	&__empty {
+		background: $white;
+		border-radius: 8px;
+		padding: 48px;
+		text-align: center;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	}
+
+	&__empty-icon {
+		font-size: 48px;
+		margin-bottom: 16px;
+	}
+
+	&__table {
+		background: $white;
+		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+		border-radius: 8px;
+		overflow: hidden;
+
+		thead th {
+			background: $bg-color;
+			font-weight: 600;
+
+			// Server Name column
+			&:nth-child(1) {
+				width: 18%;
+			}
+
+			// URL column - wider
+			&:nth-child(2) {
+				width: 30%;
+			}
+
+			// Templates column - narrower
+			&:nth-child(3) {
+				width: 10%;
+			}
+
+			// Last Sync column
+			&:nth-child(4) {
+				width: 14%;
+			}
+
+			// Status column
+			&:nth-child(5) {
+				width: 10%;
+			}
+
+			// Actions column
+			&:nth-child(6) {
+				width: 12%;
+			}
+		}
+
+		a {
+			color: $primary-color;
+			text-decoration: none;
+
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+	}
+}
+
+// Status badge
+.agwp-status {
+	display: inline-block;
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: 500;
+	text-transform: capitalize;
+
+	&--active {
+		background: rgba($success-color, 0.1);
+		color: $success-color;
+	}
+
+	&--inactive,
+	&--revoked {
+		background: rgba($error-color, 0.1);
+		color: $error-color;
+	}
+
+	&--pending {
+		background: rgba(255, 193, 7, 0.1);
+		color: #f57c00;
+	}
+}
+
+// Connections Modal
+.agwp-connections__modal {
+	.components-modal__content {
+		min-width: 400px;
+	}
+
+	.components-notice {
+		margin: 0 0 16px 0;
+	}
+
+	.components-base-control {
+		margin-bottom: 16px;
+	}
+
+	.components-textarea-control__input {
+		font-family: monospace;
+		font-size: 12px;
+	}
+}
+
+.agwp-connections__modal-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 24px;
+	padding-top: 16px;
+	border-top: 1px solid $border-color;
+}
+
+.agwp-connections__actions {
+	display: flex;
+	gap: 8px;
+
+	.components-button {
+		min-width: 32px;
+	}
+}
+
+.agwp-connections__action-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 4px 8px;
+	min-width: 36px;
+	height: 32px;
+
+	svg {
+		fill: currentColor;
+	}
+
+	&--sync {
+		&:hover:not(:disabled) {
+			color: $primary-color;
+			border-color: $primary-color;
+		}
+	}
+
+	&--remove {
+		&:hover:not(:disabled) {
+			color: $error-color;
+			border-color: $error-color;
+		}
+	}
+}
+
+.agwp-connections__revoked-section {
+	margin-top: 48px;
+	padding-top: 24px;
+	border-top: 1px solid $border-color;
+
+	h2 {
+		color: #8b0000;
+		margin-bottom: 8px;
+	}
+
+	.description {
+		color: #666;
+		margin-bottom: 16px;
+	}
+}
+
+.agwp-connections__table--revoked {
+	tbody tr {
+		background-color: rgba(139, 0, 0, 0.03);
+	}
+}
+
+.agwp-status--revoked {
+	color: #8b0000;
+	background-color: rgba(139, 0, 0, 0.1);
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+}

@@ -1,0 +1,29 @@
+.ang-custom-library #media-image-trigger_icon {
+	border: none;
+	width: 60px;
+	height: 60px;
+}
+
+.ang-custom-library .library-access-roles,
+.ang-custom-library .library-access-users {
+	display: none;
+}
+
+.ang-custom-library .sidebar .plugin-banner .brand .pro-tag {
+	margin-top: 6px;
+}
+
+.ang-custom-library .sidebar .plugin-banner .brand .version {
+	display: none;
+}
+
+.ang-custom-library .forminp-import-templates input[type="file"] {
+	box-shadow: none;
+	border-radius: 4px;
+	border: 1px solid #8c8f94;
+	padding: 8px 8px;
+}
+
+.ang-custom-library .forminp-import-templates input[type="submit"] {
+	padding: 5px 16px;
+}

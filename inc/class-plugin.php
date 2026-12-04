@@ -219,12 +219,13 @@ final class Plugin {
 	}
 
 	/**
-	 * Checks if pro addon is active.
+	 * Checks if the Pro features are available: built in since 2.6.0, or from
+	 * the old Custom Library Pro add-on while it is still active.
 	 *
 	 * @return bool
 	 */
 	public function has_pro_active() {
-		return defined( 'AGWP_CL_PRO_VERSION' );
+		return Pro\Features::is_loaded() || defined( 'AGWP_CL_PRO_VERSION' );
 	}
 
 	/**
@@ -266,10 +267,15 @@ final class Plugin {
 			return false;
 		}
 
+		require_once AGWP_LIBRARY_PLUGIN_DIR . 'inc/pro/class-features.php';
+
 		self::$instance = new self( $main_file );
 		self::$instance->register();
 
 		do_action( 'analog_custom_library_loaded' );
+
+		// Features formerly in Custom Library Pro.
+		Pro\Features::load();
 
 		return true;
 	}
