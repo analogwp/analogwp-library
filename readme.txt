@@ -1,9 +1,9 @@
 === Custom Library for Elementor – Custom Library for Elementor Templates, Elementor Patterns & Elementor Library ===
 Contributors: analogwp, lushkant, johnpixle
-Requires at least: 6.0
+Requires at least: 6.6
 Requires PHP: 7.4
-Tested up to: 6.9
-Stable tag: 2.5.0
+Tested up to: 7.1
+Stable tag: 2.6.0
 Tags: elementor, elementor templates, elementor library, elementor widgets, elementor addons
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -48,9 +48,7 @@ Clients often struggle when adding new pages or sections—they accidentally bre
 - Empower clients to expand their site while staying on-brand
 - Show clear value and professionalism in your deliverables
 
-[Upgrade to Pro](https://analogwp.com/custom-library-for-elementor/?utm_source=wporg&utm_medium=referral&utm_campaign=readme) for role-based access controls, custom branding, and import/export features perfect for teams.
-
-### Free Features
+### Features
 
 ✅ **One-Click Template Saving** – Add any Elementor template to your library instantly
 ✅ **Custom Categories** – Organize templates by type, project, or client
@@ -62,19 +60,19 @@ Clients often struggle when adding new pages or sections—they accidentally bre
 ✅ **SVG Upload Support** – Safely upload SVG files with built-in sanitization
 ✅ **Version Rollback** – Revert to previous plugin versions if needed
 
-### [Pro Features](https://analogwp.com/custom-library-for-elementor/?utm_source=wporg&utm_medium=referral&utm_campaign=readme) – Available with a Limited Time Deal!
+### Team and Agency Features
 
-🚀 **Remote Library** – Access your template library from any website
-🚀 **Template Reports** – Track template imports and get a rundown of your popular templates and library usage
-🚀 **Role-Based Access Controls** – Show/hide the library for specific users or roles
-🚀 **Custom Branding** – Change library colors, button styles, and icon to match your brand
-🚀 **Import/Export Templates** – Bulk migrate templates between sites or share with clients
-🚀 **Custom Trigger Icon** – Replace the default library icon with your own branding
-🚀 **Settings Access Control** – Restrict who can modify plugin settings
-🚀 **White-Label Ready** – Perfect for agencies delivering branded client experiences
+Everything that used to be in Custom Library Pro is now included:
+
+✅ **Remote Library** – Access your template library from any website
+✅ **Template Reports** – Track template imports and get a rundown of your popular templates and library usage
+✅ **Role-Based Access Controls** – Show/hide the library for specific users or roles
+✅ **Custom Branding** – Change library colors, button styles, and icon to match your brand
+✅ **Import/Export Templates** – Bulk migrate templates between sites or share with clients
+✅ **Custom Trigger Icon** – Replace the default library icon with your own branding
+✅ **Settings Access Control** – Restrict who can modify plugin settings
+✅ **White-Label Ready** – Perfect for agencies delivering branded client experiences
 ✨ **More Features** - We are constantly taking feedback and adding more features for power users like you
-
-[Ready to go beyond? Get PRO →](https://analogwp.com/custom-library-for-elementor/?utm_source=wporg&utm_medium=referral&utm_campaign=readme)
 
 ---
 
@@ -122,7 +120,7 @@ Think of it as your personal design system inside Elementor.
 
 = Can I use this for client projects? =
 
-Absolutely! Custom Library is perfect for agencies. Create a curated set of on-brand templates your clients can safely reuse without breaking designs. The Pro version includes role-based access controls and custom branding—ideal for white-label client delivery.
+Absolutely! Custom Library is perfect for agencies. Create a curated set of on-brand templates your clients can safely reuse without breaking designs. Role-based access controls and custom branding are built in—ideal for white-label client delivery.
 
 = Are any pre-made templates included? =
 
@@ -136,9 +134,9 @@ No, Custom Library is specifically built for Elementor and integrates directly i
 
 Full documentation is available at [analogwp.com/cl-docs](https://analogwp.com/cl-docs).
 
-= How do I upgrade to Pro? =
+= I have Custom Library Pro. What happens when I update? =
 
-Visit [analogwp.com/custom-library-for-elementor](https://analogwp.com/custom-library-for-elementor/?utm_source=wporg&utm_medium=referral&utm_campaign=readme) to upgrade. We are offering a **great deal** at the moment.
+All of Custom Library Pro's features are now part of Custom Library. When you update to 2.6.0, Custom Library Pro is deactivated automatically and your settings, remote connections and import reports are kept. You can then delete the Custom Library Pro plugin.
 
 = Need support? =
 
@@ -152,6 +150,13 @@ Contact us via the [support page](https://analogwp.com/contact/) or use the supp
 4. Custom Library popup modal in the Elementor Editor.
 
 == Changelog ==
+
+= 2.6.0 =
+* New: All Custom Library Pro features are now included: Remote Library, template import reports, custom branding and trigger icon, import/export templates, and role-based library and settings access
+* New: Custom Library Pro is deactivated automatically when this version is active; your settings are kept and you can delete it
+* Removed: Licensing, upgrade prompts and the discount-code form
+* Removed: Freemius free-trial promotion notice
+* Changed: Requires WordPress 6.6 or newer; the library popup, Reports and Connections need its React runtime
 
 = 2.5.0 =
 * New: "Save in Custom Library" dropdown menu at Page Save Options menu inside Elementor editor

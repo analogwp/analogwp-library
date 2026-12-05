@@ -10,29 +10,49 @@
  * Plugin Name: Custom Library for Elementor
  * Plugin URI:  https://analogwp.com/custom-library-for-elementor
  * Description: Custom Library for Elementor creates the foundation for a design framework that will help you create better, more consistent websites with Elementor.
- * Version:     2.5.0
+ * Version:     2.6.0
  * Author:      AnalogWP
  * Author URI:  https://analogwp.com/
  * License:     GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: analogwp-library
- * Requires at least: 6.0
+ * Requires at least: 6.6
  * Requires PHP: 7.4
- * Elementor tested up to: 3.35.9
- * Elementor Pro tested up to: 3.35.1
+ * Elementor tested up to: 4.4.2
+ * Elementor Pro tested up to: 4.3.2
  */
 
 defined( 'ABSPATH' ) || exit;
 
 define( 'AGWP_LIBRARY_ELEMENTOR_MINIMUM', '3.20.0' );
 define( 'AGWP_LIBRARY_PHP_MINIMUM', '7.4' );
-define( 'AGWP_LIBRARY_WP_MINIMUM', '6.0' );
-define( 'AGWP_LIBRARY_VERSION', '2.5.0' );
+define( 'AGWP_LIBRARY_WP_MINIMUM', '6.6' );
+define( 'AGWP_LIBRARY_VERSION', '2.6.0' );
 define( 'AGWP_LIBRARY_PLUGIN_FILE', __FILE__ );
 define( 'AGWP_LIBRARY_PLUGIN_URL', plugin_dir_url( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_DIR', plugin_dir_path( AGWP_LIBRARY_PLUGIN_FILE ) );
 define( 'AGWP_LIBRARY_PLUGIN_BASE', plugin_basename( AGWP_LIBRARY_PLUGIN_FILE ) );
-define( 'AGWP_LIBRARY_PLUGIN_PRO_URL', 'https://analogwp.com/custom-library-for-elementor' );
+
+/**
+ * Whether this site meets the plugin's PHP, WordPress and Elementor requirements,
+ * i.e. whether the plugin (including the former Pro features) will load.
+ *
+ * Reliable from `plugins_loaded` on: Elementor fires `elementor/loaded` while its
+ * main file is included.
+ *
+ * @return bool
+ */
+function agwp_custom_library_requirements_met() {
+	return version_compare( PHP_VERSION, AGWP_LIBRARY_PHP_MINIMUM, '>=' )
+		&& version_compare( get_bloginfo( 'version' ), AGWP_LIBRARY_WP_MINIMUM, '>=' )
+		&& did_action( 'elementor/loaded' )
+		&& defined( 'ELEMENTOR_VERSION' )
+		&& version_compare( ELEMENTOR_VERSION, AGWP_LIBRARY_ELEMENTOR_MINIMUM, '>=' );
+}
+
+// Custom Library Pro is now part of this plugin: stop and retire the old add-on.
+require_once AGWP_LIBRARY_PLUGIN_DIR . 'inc/pro/class-legacy-pro.php';
+\AnalogWP\CustomLibrary\Pro\Legacy_Pro::register();
 
 /**
  * Handles plugin activation.
@@ -190,7 +210,7 @@ if ( ! function_exists( 'agwp_custom_library_for_elementor_fs' ) ) {
 					'type'           => 'plugin',
 					'public_key'     => 'pk_933cd86a01a4af4c84ed15dae1d5f',
 					'is_premium'     => false,
-					'has_addons'     => true,
+					'has_addons'     => false,
 					'has_paid_plans' => false,
 					'menu'           => array(
 						'slug'           => 'agwp-custom-library',
@@ -210,6 +230,17 @@ if ( ! function_exists( 'agwp_custom_library_for_elementor_fs' ) ) {
 
 	// Init Freemius.
 	agwp_custom_library_for_elementor_fs();
+	// There are no paid plans; never show Freemius's trial promotion (sites may still have an old trial flag stored).
+	agwp_custom_library_for_elementor_fs()->add_filter( 'show_trial', '__return_false' );
+	// And drop one Freemius already saved, which would otherwise stay until dismissed.
+	add_action(
+		'admin_init',
+		static function () {
+			if ( agwp_custom_library_for_elementor_fs()->is_in_trial_promotion() ) {
+				agwp_custom_library_for_elementor_fs()->remove_sticky( 'trial_promotion' );
+			}
+		}
+	);
 	// Signal that SDK was initiated.
 	do_action( 'agwp_custom_library_for_elementor_fs_loaded' );
 

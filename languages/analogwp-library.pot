@@ -1,15 +1,16 @@
 # Copyright (C) 2026 analogwp-library
 # This file is distributed under the GPL2 license.
 #: assets/js/app/index.js:1
+#: assets/pro/js/admin-app/index.js:1
 msgid ""
 msgstr ""
-"Project-Id-Version: analogwp-library 2.5.0\n"
+"Project-Id-Version: analogwp-library 2.6.0\n"
 "Report-Msgid-Bugs-To: AnalogWP <EMAIL>\n"
 "MIME-Version: 1.0\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Content-Type: text/plain; charset=iso-8859-1\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"POT-Creation-Date: 2026-03-26T20:08:41.894Z\n"
+"POT-Creation-Date: 2026-12-04T17:33:58.050Z\n"
 "PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
 "Last-Translator: AnalogWP <EMAIL>\n"
 "Language-Team: AnalogWP <EMAIL>\n"
@@ -45,62 +46,62 @@ msgstr ""
 msgid "https://analogwp.com/"
 msgstr ""
 
-#: analogwp-library.php:49
-#: analogwp-library.php:265
+#: analogwp-library.php:69
+#: analogwp-library.php:296
 msgid "Custom Library for Elementor requires PHP version %s"
 msgstr ""
 
-#: analogwp-library.php:50
-#: analogwp-library.php:266
+#: analogwp-library.php:70
+#: analogwp-library.php:297
 msgid "Error Activating"
 msgstr ""
 
-#: analogwp-library.php:82
+#: analogwp-library.php:102
 msgid ""
 "Custom Library for Elementor requires WordPress version %s+. Because you "
 "are using an earlier version, the plugin is currently NOT RUNNING."
 msgstr ""
 
-#: analogwp-library.php:107
+#: analogwp-library.php:127
 msgid ""
 "Custom Library for Elementor requires Elementor v%s or newer in order to "
 "work. Please update Elementor to the latest version."
 msgstr ""
 
-#: analogwp-library.php:111
+#: analogwp-library.php:131
 msgid "Update Elementor Now"
 msgstr ""
 
-#: analogwp-library.php:151
+#: analogwp-library.php:171
 msgid ""
 "Custom Library for Elementor is not working because you need to activate "
 "the Elementor plugin."
 msgstr ""
 
-#: analogwp-library.php:152
+#: analogwp-library.php:172
 msgid "Activate Elementor Now"
 msgstr ""
 
-#: analogwp-library.php:159
+#: analogwp-library.php:179
 msgid ""
 "Custom Library for Elementor is not working because you need to install the "
 "Elementor plugin."
 msgstr ""
 
-#: analogwp-library.php:160
+#: analogwp-library.php:180
 msgid "Install Elementor Now"
 msgstr ""
 
-#: inc/class-plugin.php:167
+#: inc/class-plugin.php:162
 #: inc/Settings/class-register-settings.php:100
 #: inc/Settings/class-register-settings.php:101
 #: inc/Elementor/class-finder-shortcuts.php:52
-#: inc/Settings/Views/html-admin-settings.php:28
+#: inc/Settings/Views/html-admin-settings.php:27
 msgid "Settings"
 msgstr ""
 
 #: inc/class-elementor.php:120
-#: inc/Settings/Tabs/class-settings-design.php:369
+#: inc/pro/Settings/Tabs/class-extend-design.php:251
 msgid "Library"
 msgstr ""
 
@@ -110,17 +111,18 @@ msgid "Something went wrong."
 msgstr ""
 
 #: client/api.js:133
-#: assets/js/app/index.js:341
+#: client-pro/components/reports/ImportsTable.jsx:96
+#: assets/js/app/index.js:338
 msgid "Template"
 msgstr ""
 
 #: client/api.js:136
-#: assets/js/app/index.js:341
+#: assets/js/app/index.js:338
 msgid "Block"
 msgstr ""
 
 #: client/api.js:144
-#: assets/js/app/index.js:341
+#: assets/js/app/index.js:338
 msgid "Add Custom Library for Elementor"
 msgstr ""
 
@@ -144,33 +146,23 @@ msgstr ""
 msgid "Remote Only"
 msgstr ""
 
-#: client/ProModal.js:6
-msgid ""
-"Get unlimited access to the Custom Library for Elementor library and "
-"features with the PRO version."
-msgstr ""
-
-#: client/ProModal.js:7
-msgid "View Plans"
-msgstr ""
-
 #: client/PresetToggle.js:11
-#: inc/Settings/Tabs/class-settings-design.php:29
+#: inc/Settings/Tabs/class-settings-design.php:28
 msgid "Default"
 msgstr ""
 
 #: client/PresetToggle.js:12
-#: inc/Settings/Tabs/class-settings-design.php:33
+#: inc/Settings/Tabs/class-settings-design.php:32
 msgid "Light"
 msgstr ""
 
 #: client/PresetToggle.js:13
-#: inc/Settings/Tabs/class-settings-design.php:37
+#: inc/Settings/Tabs/class-settings-design.php:36
 msgid "Dark"
 msgstr ""
 
 #: client/PresetToggle.js:14
-#: inc/Settings/Tabs/class-settings-design.php:41
+#: inc/Settings/Tabs/class-settings-design.php:40
 msgid "Color"
 msgstr ""
 
@@ -180,6 +172,8 @@ msgstr ""
 
 #: client/Nav.js:6
 #: client/Nav.js:7
+#: client-pro/pages/Connections.jsx:508
+#: inc/pro/Settings/Tabs/class-settings-remote.php:516
 msgid "Templates"
 msgstr ""
 
@@ -196,8 +190,8 @@ msgstr ""
 msgid "Open in new tab"
 msgstr ""
 
-#: client/Modal.js:93
-#: client/modal/Preview.js:97
+#: client/Modal.js:92
+#: client/modal/Preview.js:96
 msgid "Import Template"
 msgstr ""
 
@@ -218,11 +212,332 @@ msgstr ""
 msgid "Close search"
 msgstr ""
 
+#: client-pro/pages/Reports.jsx:131
+#: client-pro/pages/Dashboard.jsx:22
+msgid "Import Reports"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:133
+msgid "Track and analyze template imports from your library."
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:140
+msgid "Last 7 days"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:141
+msgid "Last 30 days"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:142
+msgid "Last 90 days"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:143
+msgid "Last year"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:144
+msgid "All time"
+msgstr ""
+
+#: client-pro/pages/Reports.jsx:162
+msgid "Loading analytics..."
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:23
+msgid "View template import analytics and statistics."
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:34
+#: client-pro/components/Sidebar.jsx:22
+#: client-pro/components/Header.jsx:21
+#: inc/pro/Remote/class-connections-page.php:81
+#: inc/pro/Remote/class-connections-page.php:82
+msgid "Connections"
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:35
+msgid "Manage your server and client connections."
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:57
+#: client-pro/components/Sidebar.jsx:17
+#: client-pro/components/Header.jsx:17
+msgid "Dashboard"
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:59
+#: client-pro/components/Header.jsx:63
+#: inc/Core/class-library-manager.php:64
+#: inc/pro/Settings/Tabs/class-extend-design.php:236
+msgid "Custom Library"
+msgstr ""
+
+#: client-pro/pages/Dashboard.jsx:59
+msgid "analogwp-library"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:50
+msgid "Failed to load connections."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:120
+#: inc/pro/Settings/Tabs/class-settings-remote.php:96
+msgid "Just now"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:132
+msgid "Loading connections..."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:152
+msgid ""
+"Connections are only available in Server or Client mode. Configure your "
+"mode in the Remote Library settings."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:164
+#: inc/pro/Settings/Tabs/class-settings-remote.php:198
+msgid "Connected Clients"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:165
+#: inc/pro/Settings/Tabs/class-settings-remote.php:247
+msgid "Connected Servers"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:174
+#: client-pro/pages/Connections.jsx:209
+msgid "Add Connection"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:180
+msgid "Sites that are connected to your template library."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:181
+msgid "Remote servers you are connected to for templates."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:193
+msgid "No clients connected yet"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:194
+msgid "No servers connected yet"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:199
+msgid ""
+"Share your connection code with other sites to let them access your "
+"template library."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:200
+msgid "Add a server connection using a connection code to access remote templates."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:233
+msgid "Revoked Clients"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:235
+msgid ""
+"These clients have had their access revoked. You can unblock them to "
+"restore access."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:276
+#: inc/pro/Remote/class-connections-api.php:419
+#: inc/pro/Settings/Tabs/class-settings-remote.php:632
+msgid "Connection code is required."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:292
+msgid "Connection added successfully!"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:298
+msgid "Failed to add connection."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:306
+#: inc/pro/Settings/Tabs/class-settings-remote.php:238
+msgid "Add Server Connection"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:323
+#: inc/pro/Settings/Tabs/class-settings-remote.php:477
+msgid "Connection Name"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:324
+msgid "Optional. A friendly name to identify this connection."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:327
+#: inc/pro/Settings/Tabs/class-settings-remote.php:478
+msgid "e.g., Main Design System"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:332
+#: inc/pro/Settings/Tabs/class-settings-remote.php:188
+#: inc/pro/Settings/Tabs/class-settings-remote.php:481
+msgid "Connection Code"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:333
+msgid "Paste the connection code from the server site."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:336
+#: inc/pro/Settings/Tabs/class-settings-remote.php:482
+msgid "Paste connection code here..."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:348
+msgid "Cancel"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:357
+msgid "Connecting..."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:358
+#: inc/Elementor/editor-templates/templates.php:62
+msgid "Connect"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:379
+msgid "Are you sure you want to revoke this client\\'s access?"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:393
+msgid "Failed to revoke access."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:403
+#: client-pro/pages/Connections.jsx:603
+#: inc/pro/Settings/Tabs/class-settings-remote.php:418
+msgid "Site"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:404
+#: client-pro/pages/Connections.jsx:507
+#: client-pro/pages/Connections.jsx:604
+msgid "URL"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:405
+#: client-pro/pages/Connections.jsx:605
+msgid "Templates Used"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:406
+msgid "Last Activity"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:407
+#: client-pro/pages/Connections.jsx:510
+#: client-pro/pages/Connections.jsx:607
+#: client-pro/components/reports/ImportsTable.jsx:99
+#: inc/pro/Settings/Tabs/class-settings-remote.php:420
+#: inc/pro/Settings/Tabs/class-settings-remote.php:517
+msgid "Status"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:408
+#: client-pro/pages/Connections.jsx:511
+#: client-pro/pages/Connections.jsx:608
+#: inc/pro/Settings/Tabs/class-settings-remote.php:421
+#: inc/pro/Settings/Tabs/class-settings-remote.php:518
+msgid "Actions"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:427
+#: client-pro/pages/Connections.jsx:530
+msgid "Active"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:441
+#: inc/pro/Settings/Tabs/class-settings-remote.php:449
+msgid "Revoke"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:465
+msgid "Are you sure you want to remove this connection?"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:479
+#: inc/pro/Settings/Tabs/class-settings-remote.php:726
+msgid "Failed to remove connection."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:496
+msgid "Failed to sync connection."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:506
+msgid "Server Name"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:509
+#: inc/pro/Settings/Tabs/class-settings-remote.php:419
+msgid "Last Sync"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:542
+#: inc/pro/Settings/Tabs/class-settings-remote.php:547
+msgid "Sync Now"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:554
+#: inc/pro/Settings/Tabs/class-settings-remote.php:550
+msgid "Remove"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:579
+msgid "Are you sure you want to unblock this client and restore their access?"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:593
+msgid "Failed to unblock client."
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:606
+#: client-pro/pages/Connections.jsx:626
+msgid "Revoked"
+msgstr ""
+
+#: client-pro/pages/Connections.jsx:637
+msgid "Unblock"
+msgstr ""
+
+#: client-pro/components/Sidebar.jsx:31
+#: client-pro/components/Header.jsx:29
+#: inc/pro/Analytics/class-reports-page.php:82
+#: inc/pro/Analytics/class-reports-page.php:83
+#: inc/pro/Settings/Tabs/class-settings-reports.php:40
+msgid "Reports"
+msgstr ""
+
+#: inc/pro/class-legacy-pro.php:148
+msgid "Custom Library Pro has been deactivated."
+msgstr ""
+
+#: inc/pro/class-legacy-pro.php:149
+msgid ""
+"All of its features are now part of Custom Library, and your settings are "
+"kept, so you can safely delete the Pro plugin."
+msgstr ""
+
 #: inc/Settings/class-onboarding.php:93
 msgid "Sorry, you are not allowed to manage Custom Library onboarding."
 msgstr ""
 
 #: inc/Settings/class-onboarding.php:267
+#: inc/pro/Remote/class-connections-api.php:697
 msgid "Unknown"
 msgstr ""
 
@@ -230,58 +545,44 @@ msgstr ""
 msgid "Uncategorized"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:77
+#: inc/Settings/class-admin-settings.php:75
 msgid "Your settings have been saved."
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:152
+#: inc/Settings/class-admin-settings.php:150
 msgid "The changes you made will be lost if you navigate away from this page."
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:153
+#: inc/Settings/class-admin-settings.php:151
 msgid "Select Image"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:154
+#: inc/Settings/class-admin-settings.php:152
 msgid "Use this image"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:332
-#: client/blocks/BlockList.js:386
-#: client/blocks/BlockList.js:436
-msgid "Pro"
-msgstr ""
-
-#: inc/Settings/class-admin-settings.php:333
-msgid "Upgrade to Pro"
-msgstr ""
-
-#: inc/Settings/class-admin-settings.php:911
+#: inc/Settings/class-admin-settings.php:706
 msgid "Toggle"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:975
-#: inc/Settings/class-admin-settings.php:1014
+#: inc/Settings/class-admin-settings.php:770
 msgid "Change Image"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:976
-#: inc/Settings/class-admin-settings.php:1015
+#: inc/Settings/class-admin-settings.php:771
 msgid "Revert to Default"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:1134
-#: inc/Settings/class-admin-settings.php:1157
+#: inc/Settings/class-admin-settings.php:848
 msgid "Import"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:1167
-#: inc/Settings/class-admin-settings.php:1168
+#: inc/Settings/class-admin-settings.php:858
+#: inc/Settings/class-admin-settings.php:859
 msgid "Go"
 msgstr ""
 
-#: inc/Settings/class-admin-settings.php:1197
-#: inc/Settings/class-admin-settings.php:1215
+#: inc/Settings/class-admin-settings.php:888
 msgid "Export All"
 msgstr ""
 
@@ -295,11 +596,6 @@ msgstr ""
 
 #: inc/Elementor/class-finder-shortcuts.php:58
 msgid "Theme Custom Library for Elementor"
-msgstr ""
-
-#: inc/Core/class-library-manager.php:64
-#: inc/Settings/Tabs/class-settings-design.php:354
-msgid "Custom Library"
 msgstr ""
 
 #: inc/Core/class-library-manager.php:126
@@ -357,65 +653,309 @@ msgstr ""
 msgid "Back to Library"
 msgstr ""
 
-#: client/modal/Preview.js:104
+#: client/modal/Preview.js:102
 msgid "Loading icon"
 msgstr ""
 
-#: client/blocks/Sidebar.js:428
+#: client/blocks/Sidebar.js:424
 msgid "Expand subcategories"
 msgstr ""
 
-#: client/blocks/Sidebar.js:429
+#: client/blocks/Sidebar.js:425
 msgid "Collapse subcategories"
 msgstr ""
 
-#: client/blocks/BlockList.js:321
+#: client/blocks/BlockList.js:315
 msgid "The %s has been imported and is now available in the"
 msgstr ""
 
-#: client/blocks/BlockList.js:332
+#: client/blocks/BlockList.js:326
 msgid "Elementor %s library"
 msgstr ""
 
-#: client/blocks/BlockList.js:346
+#: client/blocks/BlockList.js:340
 msgid "Ok, thanks"
 msgstr ""
 
-#: client/blocks/BlockList.js:358
+#: client/blocks/BlockList.js:352
 msgid "No Templates found"
 msgstr ""
 
-#: client/blocks/BlockList.js:362
+#: client/blocks/BlockList.js:356
 msgid "Loading Templates..."
 msgstr ""
 
-#: client/blocks/BlockList.js:417
+#: client/blocks/BlockList.js:408
 msgid "Insert"
 msgstr ""
 
-#: inc/Settings/Views/html-admin-settings.php:57
+#: client-pro/components/reports/TopTemplates.jsx:21
+msgid "Top Templates"
+msgstr ""
+
+#: client-pro/components/reports/TopTemplates.jsx:25
+msgid "No data available."
+msgstr ""
+
+#: client-pro/components/reports/StatsCards.jsx:25
+msgid "Total Imports"
+msgstr ""
+
+#: client-pro/components/reports/StatsCards.jsx:31
+msgid "Local Imports"
+msgstr ""
+
+#: client-pro/components/reports/StatsCards.jsx:37
+msgid "Remote Imports"
+msgstr ""
+
+#: client-pro/components/reports/StatsCards.jsx:43
+msgid "Failed Imports"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:66
+msgid "All Imports"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:68
+msgid "total"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:73
+msgid "Per page:"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:89
+msgid "No imports recorded yet."
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:97
+#: inc/Settings/Views/html-admin-onboarding.php:129
+msgid "Type"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:98
+#: inc/pro/Remote/class-mode-manager.php:189
+#: inc/pro/Settings/Tabs/class-settings-remote.php:146
+msgid "Client"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:100
+msgid "Date"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:107
+msgid "Untitled Template"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:131
+msgid "Local"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:154
+msgid "? Previous"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:157
+msgid "Page"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:157
+msgid "of"
+msgstr ""
+
+#: client-pro/components/reports/ImportsTable.jsx:164
+msgid "Next ?"
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:187
+#: inc/pro/Settings/Tabs/class-settings-remote.php:136
+msgid "Standalone"
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:188
+#: inc/pro/Settings/Tabs/class-settings-remote.php:141
+msgid "Server"
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:200
+#: inc/pro/Settings/Tabs/class-settings-remote.php:137
+msgid "Local library only. Templates are stored and used on this site only."
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:201
+msgid ""
+"Share your library with other sites. Generate a connection code for clients "
+"to connect."
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:202
+msgid "Connect to a remote library server to access templates from another site."
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:278
+msgid "Invalid operating mode specified."
+msgstr ""
+
+#: inc/pro/Remote/class-mode-manager.php:289
+msgid "Server mode requires HTTPS. Please ensure your site uses SSL."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-page.php:123
+#: inc/pro/Analytics/class-reports-page.php:125
+msgid ""
+"Please run npm run build-app or npm run dev-app to build the admin app "
+"assets."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:204
+msgid "You do not have permission to access this resource."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:247
+#: inc/pro/Remote/class-connections-api.php:299
+#: inc/pro/Remote/class-connections-api.php:325
+msgid "This endpoint is only available in Server mode."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:273
+msgid "This endpoint is only available in Client mode."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:337
+msgid "Failed to unblock the connection."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:352
+msgid "Connection has been unblocked successfully."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:408
+msgid "Adding connections is only available in Client mode."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:461
+#: inc/pro/Settings/Tabs/class-settings-remote.php:664
+msgid "Connection restored successfully!"
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:471
+#: inc/pro/Settings/Tabs/class-settings-remote.php:671
+msgid "You are already connected to this server."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:480
+#: inc/pro/Settings/Tabs/class-settings-remote.php:31
+#: inc/pro/Settings/Tabs/class-settings-remote.php:678
+msgid "Remote Library"
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:494
+#: inc/pro/Settings/Tabs/class-settings-remote.php:698
+msgid "Failed to save connection."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:505
+#: inc/pro/Settings/Tabs/class-settings-remote.php:692
+msgid "Successfully connected to server!"
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:526
+#: inc/pro/Remote/class-connections-api.php:598
+#: inc/pro/Settings/Tabs/class-settings-remote.php:603
+#: inc/pro/Settings/Tabs/class-settings-remote.php:717
+#: inc/pro/Settings/Tabs/class-settings-remote.php:745
+#: inc/pro/Remote/Client/class-client-manager.php:642
+msgid "Invalid connection ID."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:537
+#: inc/pro/Remote/class-connections-api.php:608
+msgid "Connection not found."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:546
+#: inc/pro/Remote/class-connections-api.php:554
+msgid "You cannot delete this connection."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:564
+msgid "Failed to delete connection."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:572
+msgid "Connection removed successfully."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:588
+msgid "Syncing is only available in Client mode."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:631
+msgid "Connection synced successfully."
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:655
+#: inc/pro/Remote/class-connections-api.php:680
+#: inc/pro/Settings/Tabs/class-settings-remote.php:436
+#: inc/pro/Settings/Tabs/class-settings-remote.php:538
+msgid "ago"
+msgstr ""
+
+#: inc/pro/Remote/class-connections-api.php:655
+#: inc/pro/Remote/class-connections-api.php:680
+#: inc/pro/Settings/Tabs/class-settings-reports.php:144
+#: inc/pro/Settings/Tabs/class-settings-remote.php:438
+msgid "Never"
+msgstr ""
+
+#: inc/pro/Remote/class-connection-key.php:162
+msgid "Invalid connection code format. Code must start with \"awpl_\"."
+msgstr ""
+
+#: inc/pro/Remote/class-connection-key.php:173
+msgid "Invalid connection code format. The code appears to be incomplete."
+msgstr ""
+
+#: inc/pro/Remote/class-connection-key.php:213
+msgid "The connection code contains an invalid server URL."
+msgstr ""
+
+# %s: error message
+#: inc/pro/Remote/class-connection-key.php:274
+#: inc/pro/Remote/Client/class-remote-library.php:99
+msgid "Failed to connect to server: %s"
+msgstr ""
+
+# %d: HTTP status code
+#: inc/pro/Remote/class-connection-key.php:294
+msgid "Server returned error status %d."
+msgstr ""
+
+#: inc/pro/Remote/class-connection-key.php:307
+#: inc/pro/Remote/Client/class-remote-library.php:123
+msgid "Invalid response from server."
+msgstr ""
+
+#: inc/pro/Analytics/class-analytics-api.php:177
+msgid "You do not have permission to access analytics."
+msgstr ""
+
+#: inc/pro/Analytics/class-analytics-api.php:193
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: inc/pro/Analytics/class-analytics-api.php:285
+msgid "No data available for export."
+msgstr ""
+
+# %d: number of deleted entries
+#: inc/pro/Analytics/class-analytics-api.php:313
+msgid "%d log entries deleted."
+msgstr ""
+
+#: inc/Settings/Views/html-admin-settings.php:56
 msgid "Save changes"
-msgstr ""
-
-#: inc/Settings/Views/html-admin-settings.php:96
-msgid "Your Email"
-msgstr ""
-
-#: inc/Settings/Views/html-admin-settings.php:97
-msgid "First Name"
-msgstr ""
-
-#: inc/Settings/Views/html-admin-settings.php:98
-msgid "Send me the coupon"
-msgstr ""
-
-# %s: Link to AnalogWP privacy policy.
-#: inc/Settings/Views/html-admin-settings.php:106
-msgid "By submitting your details, you agree to our %s."
-msgstr ""
-
-#: inc/Settings/Views/html-admin-settings.php:107
-msgid "privacy policy"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:18
@@ -431,57 +971,57 @@ msgid "Customize your custom library."
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:29
-#: inc/Settings/Tabs/class-settings-design.php:67
+#: inc/Settings/Tabs/class-settings-design.php:66
 msgid "Library popup style"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:33
-#: inc/Settings/Tabs/class-settings-design.php:75
+#: inc/Settings/Tabs/class-settings-design.php:74
 msgid "Compact (popup)"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:37
-#: inc/Settings/Tabs/class-settings-design.php:76
+#: inc/Settings/Tabs/class-settings-design.php:75
 msgid "Fullscreen"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:43
-#: inc/Settings/Tabs/class-settings-design.php:85
+#: inc/Settings/Tabs/class-settings-design.php:84
 msgid "Template columns"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:47
-#: inc/Settings/Tabs/class-settings-design.php:93
+#: inc/Settings/Tabs/class-settings-design.php:92
 msgid "2 Columns"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:51
-#: inc/Settings/Tabs/class-settings-design.php:94
+#: inc/Settings/Tabs/class-settings-design.php:93
 msgid "3 Columns"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:55
-#: inc/Settings/Tabs/class-settings-design.php:95
+#: inc/Settings/Tabs/class-settings-design.php:94
 msgid "Auto"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:61
-#: inc/Settings/Tabs/class-settings-design.php:104
+#: inc/Settings/Tabs/class-settings-design.php:103
 msgid "Categories location"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:65
-#: inc/Settings/Tabs/class-settings-design.php:112
+#: inc/Settings/Tabs/class-settings-design.php:111
 msgid "Sidebar"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:69
-#: inc/Settings/Tabs/class-settings-design.php:113
+#: inc/Settings/Tabs/class-settings-design.php:112
 msgid "Horizontal"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:73
-#: inc/Settings/Tabs/class-settings-design.php:114
+#: inc/Settings/Tabs/class-settings-design.php:113
 msgid "None"
 msgstr ""
 
@@ -521,10 +1061,6 @@ msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:128
 msgid "Title"
-msgstr ""
-
-#: inc/Settings/Views/html-admin-onboarding.php:129
-msgid "Type"
 msgstr ""
 
 #: inc/Settings/Views/html-admin-onboarding.php:130
@@ -591,397 +1127,115 @@ msgstr ""
 msgid "Reinstall this version"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:32
+#: inc/Settings/Tabs/class-settings-tools.php:31
 msgid "Tools"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:53
+#: inc/Settings/Tabs/class-settings-tools.php:52
 msgid "Updated successfully"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:54
+#: inc/Settings/Tabs/class-settings-tools.php:53
 msgid "Update failed! Please try again"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:68
-#: inc/Settings/Tabs/class-settings-tools.php:92
+#: inc/Settings/Tabs/class-settings-tools.php:67
+#: inc/Settings/Tabs/class-settings-tools.php:91
 msgid "Run Update"
 msgstr ""
 
 # %s: Number of templates to update.
-#: inc/Settings/Tabs/class-settings-tools.php:72
+#: inc/Settings/Tabs/class-settings-tools.php:71
 msgid "%1$s ? %2$s template(s)"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:84
+#: inc/Settings/Tabs/class-settings-tools.php:83
 msgid "Update Library Templates"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:89
+#: inc/Settings/Tabs/class-settings-tools.php:88
 msgid ""
 "This action will update any templates found to be outdated in the Custom "
 "Library from their source template in Elementor template library."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:90
+#: inc/Settings/Tabs/class-settings-tools.php:89
 msgid ""
 "Note: Outdated templates are templates that were created before the current "
 "version of this plugin. You only need to run this when you think there is a "
 "problem in the Custom Library."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:101
+#: inc/Settings/Tabs/class-settings-tools.php:100
 msgid "Remove Data on Uninstall"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:105
+#: inc/Settings/Tabs/class-settings-tools.php:104
 msgid ""
 "Check this box to remove all data stored by Custom Library for Elementor "
 "plugin, including license info, user settings, import history etc."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:124
-msgid "Templates Importer"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-tools.php:129
-msgid ""
-"Imports .json or .zip files exported only via the Custom Library Pro "
-"templates exporter."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-tools.php:138
-msgid "Templates Exporter"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-tools.php:143
-msgid "Exports all the templates published and available in the Custom Library."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-tools.php:192
+#: inc/Settings/Tabs/class-settings-tools.php:154
 msgid "No outdated templates found."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-tools.php:212
+#: inc/Settings/Tabs/class-settings-tools.php:174
 msgid "Failed to update outdated templates."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-reports.php:28
-msgid "Reports"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:43
-msgid "Template Import Reports"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:44
-msgid ""
-"Track and analyze template imports across your sites. Monitor usage "
-"patterns and gain insights into your template library."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:53
-msgid "Import Tracking"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:54
-msgid "This data is safely stored on your site and never leaves your site."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:60
-msgid "Enabled"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:61
-msgid ""
-"Track all template imports including template name, import time, and client "
-"site details."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:65
-msgid "Disabled"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:66
-msgid "Do not track template imports."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:75
-#: inc/Settings/Tabs/class-settings-remote.php:81
-msgid "More controls"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-reports.php:76
-msgid ""
-"Unlock powerful reporting features with Pro including detailed import logs, "
-"client site tracking, export capabilities, and automatic data cleanup "
-"options."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:28
-msgid "Remote Library"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:43
-msgid "Remote Library Settings"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:46
-msgid ""
-"Configure your library to share templates with other sites (Server mode) or "
-"connect to remote libraries (Client mode)."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:48
-msgid "Learn more"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:55
-msgid "Operating Mode"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:61
-msgid "Standalone"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:62
-msgid "Local library only. Templates are stored and used on this site only."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:66
-msgid "Server"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:67
-msgid ""
-"Share your library with other sites. Generate a connection-code for clients "
-"to connect to this remote library server."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:71
-msgid "Client"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:72
-msgid "Connect to remote library servers to access templates from another site."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-remote.php:82
-msgid ""
-"A plethora of controls to serve your own template library remotely or "
-"access remote libraries, such as Secure Connection-code, Connected Sites, "
-"Reports and more. "
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:26
+#: inc/Settings/Tabs/class-settings-general.php:25
 msgid "General"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:47
+#: inc/Settings/Tabs/class-settings-general.php:46
 msgid "General Settings"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:53
+#: inc/Settings/Tabs/class-settings-general.php:52
 msgid "Hide Default Library icon"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:54
+#: inc/Settings/Tabs/class-settings-general.php:53
 msgid "Removes the default template library icon from the editor toolbar."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:60
+#: inc/Settings/Tabs/class-settings-general.php:59
 msgid "Disable Default auto-popup"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:61
+#: inc/Settings/Tabs/class-settings-general.php:60
 msgid ""
 "Stops the default template library popup from appearing when you open Theme "
 "Builder pages."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:77
+#: inc/Settings/Tabs/class-settings-general.php:76
 msgid "Placeholder image"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:81
+#: inc/Settings/Tabs/class-settings-general.php:80
 msgid "Replace the default placeholder image."
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:98
-msgid "Trigger icon"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:102
-msgid "Replace the trigger icon."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:113
-msgid "Library Access"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:121
-#: inc/Settings/Tabs/class-settings-general.php:141
-msgid "Show to All"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:122
-#: inc/Settings/Tabs/class-settings-general.php:142
-msgid "Show only to specific roles"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:123
-#: inc/Settings/Tabs/class-settings-general.php:143
-msgid "Show only to specific users"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:132
-msgid "Settings Access"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-general.php:133
-msgid ""
-"Please note, by default all administrators have settings access even if it "
-"is not explicitly set here to avoid accidental lockouts."
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:52
+#: inc/Settings/Tabs/class-settings-design.php:51
 msgid "Design"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-design.php:120
+#: inc/Settings/Tabs/class-settings-design.php:119
 msgid "Show categories template count"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-design.php:129
+#: inc/Settings/Tabs/class-settings-design.php:128
 msgid "Library styles"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-design.php:137
+#: inc/Settings/Tabs/class-settings-design.php:136
 msgid "Preset"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-design.php:138
+#: inc/Settings/Tabs/class-settings-design.php:137
 msgid "Customize"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:160
-msgid "Header colors"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:167
-msgid "Header Background"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:175
-msgid "Header Text"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:183
-msgid "Header Border Bottom"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:195
-msgid "Categories colors"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:201
-msgid "Categories Background"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:209
-msgid "Categories Text"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:217
-msgid "Active Category Text"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:229
-msgid "Button colors"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:235
-msgid "Button Background Color"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:243
-msgid "Button Text Color"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:251
-msgid "Button Border Color"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:263
-msgid "Body colors"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:269
-msgid "Library Background"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:277
-msgid "Library Text"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:285
-msgid "Favorite Icon"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:293
-msgid "Hover Overlay"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:301
-msgid "Thumbnail border"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:313
-msgid "Notifications colors"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:319
-msgid "Notice text"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:327
-msgid "Notice background"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:335
-msgid "Notice border"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:347
-msgid "Plugin/menu label"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:362
-msgid "Library title"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:377
-msgid "Show Buttons on hover"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:390
-msgid "Show Preview Button"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:391
-msgid "Show Edit Button"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:399
-msgid "Button Styles"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:404
-msgid "Button Border Radius"
-msgstr ""
-
-#: inc/Settings/Tabs/class-settings-design.php:410
-msgid "Button Border Width"
 msgstr ""
 
 #: inc/Featuresets/rollback/class-rollbacker.php:153
@@ -1041,10 +1295,6 @@ msgstr ""
 msgid "Upgrade"
 msgstr ""
 
-#: inc/Elementor/editor-templates/templates.php:62
-msgid "Connect"
-msgstr ""
-
 #: inc/Elementor/editor-templates/templates.php:69
 msgid "Site Templates"
 msgstr ""
@@ -1094,7 +1344,520 @@ msgstr ""
 msgid "Large"
 msgstr ""
 
-#: inc/Settings/Tabs/class-settings-general.php:67
+#: inc/pro/Settings/Tabs/class-settings-reports.php:60
+msgid "Coming Soon:"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:61
+msgid ""
+"The Reports page is currently under development and will be launched soon. "
+"You can configure tracking settings below in the meantime, this data never "
+"leaves your site and is used solely for generating reports."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:99
+msgid ""
+"Configure template import tracking and data retention settings. (Reports "
+"are not available in Remote Library >> Client mode.)"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:112
+msgid "Enable Import Tracking"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:113
+msgid "This data is strictly stored on your site and never leaves your site."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:122
+msgid "Track template imports to generate reports and analytics."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:129
+msgid "Auto-delete records after"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:130
+msgid ""
+"Automatically delete import records older than the selected time period. "
+"Default is 1 year."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:140
+msgid "1 Week"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:141
+msgid "1 Month"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:142
+msgid "3 Months"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-reports.php:143
+msgid "1 Year"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:90
+msgid ""
+"Are you sure you want to regenerate the API key? All existing client "
+"connections will need to reconnect."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:91
+msgid "Are you sure you want to revoke access for %s?"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:92
+msgid "Are you sure you want to remove the connection to %s?"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:93
+msgid "Please enter a connection code."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:94
+msgid "Syncing..."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:95
+msgid "Sync failed."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:97
+msgid "Copied!"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:98
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:99
+msgid "Click save to apply and setup the new Mode."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:118
+msgid "Remote Library Settings"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:121
+msgid ""
+"Configure your library to share templates with other sites (Server mode) or "
+"connect to remote libraries (Client mode)."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:123
+msgid "Learn more"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:130
+msgid "Operating Mode"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:142
+msgid ""
+"Share your library with other sites. Generate a connection-code for clients "
+"to connect to this remote library server."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:147
+msgid "Connect to remote library servers to access templates from another site."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:181
+msgid "Server Settings"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:182
+msgid "Share your template library with other WordPress sites."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:191
+msgid "Share this code with sites that need to access your library."
+msgstr ""
+
+# %d: number of connected clients
+#: inc/pro/Settings/Tabs/class-settings-remote.php:201
+msgid "%d site(s) connected to your library."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:211
+msgid "View Connected Clients"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:231
+msgid "Client Settings"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:232
+msgid "Connect to remote library servers to access their templates."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:240
+msgid "Paste a connection code from the server site to connect."
+msgstr ""
+
+# %d: number of connected servers
+#: inc/pro/Settings/Tabs/class-settings-remote.php:250
+msgid "You are connected to %d remote library server(s)."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:260
+msgid "View Connected Servers"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:267
+msgid "Template Visibility"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:276
+msgid "Show All Templates"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:277
+msgid "Show only remote templates"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:278
+msgid "Show only local templates"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:358
+msgid "Copy"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:364
+msgid "Regenerate Key"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:367
+msgid "Warning: Regenerating will disconnect all connected clients."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:383
+msgid "View Connections"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:413
+msgid "No clients connected yet."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:486
+msgid "Connect to Server"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:510
+msgid "No servers connected yet. Add a connection above to get started."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:515
+msgid "Name"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:540
+msgid "Never synced"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:573
+#: inc/pro/Settings/Tabs/class-settings-remote.php:597
+#: inc/pro/Settings/Tabs/class-settings-remote.php:625
+#: inc/pro/Settings/Tabs/class-settings-remote.php:711
+#: inc/pro/Settings/Tabs/class-settings-remote.php:739
+#: inc/pro/Remote/Client/class-client-manager.php:636
+msgid "Permission denied."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:583
+msgid "Connection key regenerated. All existing clients have been disconnected."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:610
+msgid "Client access revoked."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:612
+msgid "Failed to revoke client access."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:724
+msgid "Server connection removed."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-settings-remote.php:752
+msgid "Sync completed."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-tools.php:53
+msgid "Templates Importer"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-tools.php:58
+msgid ""
+"Imports .json or .zip files exported only via the Custom Library Pro "
+"templates exporter."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-tools.php:67
+msgid "Templates Exporter"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-tools.php:72
+msgid "Exports all the templates published and available in the Custom Library."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:51
+msgid "Trigger icon"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:55
+msgid "Replace the trigger icon."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:66
+msgid "Library Access"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:74
+#: inc/pro/Settings/Tabs/class-extend-general.php:110
+msgid "Show to All"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:75
+#: inc/pro/Settings/Tabs/class-extend-general.php:111
+msgid "Show only to specific roles"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:76
+#: inc/pro/Settings/Tabs/class-extend-general.php:112
+msgid "Show only to specific users"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:81
+msgid "(Library Access) User Roles"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:89
+msgid "(Library Access) Users"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:101
+msgid "Settings Access"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:102
+msgid ""
+"Please note, by default all administrators have settings access even if it "
+"is not explicitly set here to avoid accidental lockouts."
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:117
+msgid "(Settings Access) User Roles"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-general.php:125
+msgid "(Settings Access) Users"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:43
+msgid "Header colors"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:49
+msgid "Header Background"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:57
+msgid "Header Text"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:65
+msgid "Header Border Bottom"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:77
+msgid "Categories colors"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:83
+msgid "Categories Background"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:91
+msgid "Categories Text"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:99
+msgid "Active Category Text"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:111
+msgid "Button colors"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:117
+msgid "Button Background Color"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:125
+msgid "Button Text Color"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:133
+msgid "Button Border Color"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:145
+msgid "Body colors"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:151
+msgid "Library Background"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:159
+msgid "Library Text"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:167
+msgid "Favorite Icon"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:175
+msgid "Hover Overlay"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:183
+msgid "Thumbnail border"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:195
+msgid "Notifications colors"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:201
+msgid "Notice text"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:209
+msgid "Notice background"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:217
+msgid "Notice border"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:229
+msgid "Plugin/menu label"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:244
+msgid "Library title"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:259
+msgid "Show Buttons on hover"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:272
+msgid "Show Preview Button"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:273
+msgid "Show Edit Button"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:281
+msgid "Button styles"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:287
+msgid "Button Border Radius"
+msgstr ""
+
+#: inc/pro/Settings/Tabs/class-extend-design.php:294
+msgid "Button Border Width"
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:91
+msgid "API key is required."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:99
+msgid "Request timestamp is required."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:107
+msgid "Request signature is required."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:117
+msgid "The API key provided is invalid."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:150
+msgid "Request signature is invalid."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:181
+msgid "Request timestamp is too old or too far in the future."
+msgstr ""
+
+# %d: rate limit
+#: inc/pro/Remote/Server/class-server-auth.php:216
+msgid "Rate limit exceeded. Maximum %d requests per hour."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-auth.php:287
+msgid "Unknown Client"
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-api.php:143
+msgid "Your access has been revoked. Contact the server administrator."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-api.php:190
+msgid "A valid client URL is required."
+msgstr ""
+
+#: inc/pro/Remote/Server/class-server-api.php:333
+#: inc/pro/Remote/Server/class-server-api.php:345
+#: inc/pro/Remote/Client/class-remote-library.php:261
+msgid "Template not found."
+msgstr ""
+
+# %d: HTTP status code
+#: inc/pro/Remote/Client/class-remote-library.php:112
+msgid "Server returned status code %d."
+msgstr ""
+
+#: inc/pro/Remote/Client/class-remote-library.php:165
+msgid "Handshake failed."
+msgstr ""
+
+#: inc/pro/Remote/Client/class-remote-library.php:207
+msgid "Failed to fetch templates."
+msgstr ""
+
+# %d: HTTP status code
+#: inc/pro/Remote/Client/class-remote-library.php:331
+msgid "Request failed with status %d."
+msgstr ""
+
+#: inc/pro/Remote/Client/class-client-manager.php:568
+msgid "Remote Server"
+msgstr ""
+
+#: inc/pro/Remote/Client/class-client-manager.php:648
+msgid "Failed to sync templates."
+msgstr ""
+
+# %d: number of templates
+#: inc/pro/Remote/Client/class-client-manager.php:655
+msgid "Successfully synced %d templates."
+msgstr ""
+
+#: inc/Settings/Tabs/class-settings-general.php:66
 msgctxt "settings title"
 msgid "Enable SVG Uploads"
 msgstr ""

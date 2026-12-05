@@ -110,15 +110,10 @@ final class Plugin {
 			'ajaxurl'                            => admin_url( 'admin-ajax.php' ),
 			'favorites'                          => $favorites,
 			'blockFavorites'                     => $block_favorites,
-			'isPro'                              => Utils::is_pro(),
 			'version'                            => AGWP_LIBRARY_VERSION,
 			'elementorURL'                       => admin_url( 'edit.php?post_type=elementor_library' ),
 			'debugMode'                          => ( defined( 'ANALOGWP_DEBUG' ) && ANALOGWP_DEBUG ),
 			'pluginURL'                          => AGWP_LIBRARY_PLUGIN_URL,
-			'license'                            => Utils::has_pro() ? array(
-				'status'  => $options->get( 'analog_custom_library_license_key_status' ),
-				'message' => get_transient( 'analog_custom_library_license_message' ),
-			) : false,
 			'adminURL'                           => admin_url(),
 			'siteURL'                            => get_site_url(),
 			'isContainer'                        => Utils::is_container(),
@@ -219,12 +214,13 @@ final class Plugin {
 	}
 
 	/**
-	 * Checks if pro addon is active.
+	 * Checks if the Pro features are available: built in since 2.6.0, or from
+	 * the old Custom Library Pro add-on while it is still active.
 	 *
 	 * @return bool
 	 */
 	public function has_pro_active() {
-		return defined( 'AGWP_CL_PRO_VERSION' );
+		return Pro\Features::is_loaded() || defined( 'AGWP_CL_PRO_VERSION' );
 	}
 
 	/**
@@ -266,10 +262,15 @@ final class Plugin {
 			return false;
 		}
 
+		require_once AGWP_LIBRARY_PLUGIN_DIR . 'inc/pro/class-features.php';
+
 		self::$instance = new self( $main_file );
 		self::$instance->register();
 
 		do_action( 'analog_custom_library_loaded' );
+
+		// Features formerly in Custom Library Pro.
+		Pro\Features::load();
 
 		return true;
 	}

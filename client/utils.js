@@ -30,10 +30,6 @@ export function generateUEID() {
 	return first + second;
 }
 
-export function hasProTemplates( templates ) {
-	return templates.some( ( template ) => template.is_pro === true );
-}
-
 
 export function isNewTheme( date ) {
 	const start = moment.unix( date );

@@ -12,6 +12,7 @@
 /phpunit.xml
 /build
 /client
+/client-pro
 .nvmrc
 .wp-env.json
 phpcs.xml.dist
